@@ -1,0 +1,11 @@
+*.zip
+backups/
+_new_base_sdvg_ae_panel/
+_old_sdvg_panel_for_merge/
+_reference_sdvg_panel/
+gifer-*.html
+gifer-*.json
+gifer-main.js
+node_modules/
+.DS_Store
+Thumbs.db

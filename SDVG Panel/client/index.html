@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SDVG Panel</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="chat-panel" aria-label="SDVG chat">
+      <button class="settings-toggle" id="settingsToggle" type="button" title="Настройки" aria-label="Настройки">⚙</button>
+
+      <section class="chat-stream" id="chatStream" aria-live="polite">
+        <div class="typing-line" id="typingLine">
+          <div class="typing-bubble">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <p id="typingText">Заказчик печатает...</p>
+        </div>
+      </section>
+
+      <aside class="settings-panel" id="settingsPanel" aria-hidden="true">
+        <div class="settings-head">
+          <strong>Настройки</strong>
+          <button id="settingsClose" type="button" aria-label="Закрыть">×</button>
+        </div>
+
+        <label>
+          Скорость
+          <select id="speedSelect">
+            <option value="verySlow">Очень медленно</option>
+            <option value="slow">Медленно</option>
+            <option value="normal">По умолчанию</option>
+            <option value="fast">Быстро</option>
+            <option value="chaos">Очень быстро</option>
+          </select>
+        </label>
+
+        <label>
+          GIF
+          <select id="gifModeSelect">
+            <option value="off">Выкл</option>
+            <option value="on">Включены</option>
+            <option value="often">Часто</option>
+          </select>
+        </label>
+
+        <label>
+          Источник GIF
+          <select id="gifSourceSelect">
+            <option value="local">Локальные GIF</option>
+            <option value="giphy">GIPHY API</option>
+          </select>
+        </label>
+
+        <label>
+          GIPHY API key
+          <input id="apiKeyInput" type="password" placeholder="вставь свой ключ" autocomplete="off" />
+        </label>
+
+        <button class="save-button" id="saveSettingsButton" type="button">Сохранить</button>
+      </aside>
+    </main>
+
+    <script src="./assets/gifs/local-gifs.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
